@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #a29bfe;
+    letter-spacing: 1px;
+}
+
+.result-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#result {
+    flex: 1;
+    padding: 15px;
+    background: #14141f;
+    border: 2px solid #3c3c5a;
+    color: #00ffcc;
+    border-radius: 8px;
+    font-size: 18px;
+    font-family: 'Courier New', monospace;
+    outline: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#copy-btn {
+    background: #3c3c5a;
+    border: none;
+    padding: 0 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+#copy-btn:hover {
+    background: #4e4e75;
+}
+
+.settings {
+    margin-bottom: 25px;
+}
+
+.setting {
+    margin-bottom: 20px;
+}
+
+.setting label {
+    display: block;
+    margin-bottom: 10px;
+    color: #b2bec3;
+    font-size: 15px;
+}
+
+.setting span {
+    color: #a29bfe;
+    font-weight: bold;
+}
+
+/* Стилизация ползунка */
+input[type="range"] {
+    width: 100%;
+    accent-color: #a29bfe;
+    cursor: pointer;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.checkbox-group label {
+    color: #dfe6e9;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="checkbox"] {
+    accent-color: #a29bfe;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+#generate-btn {
+    width: 100%;
+    padding: 15px;
+    background: #a29bfe;
+    color: #1e1e2f;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#generate-btn:hover {
+    background: #8c7ae6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(162, 155, 254, 0.4);
+}
