@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -5,8 +7,8 @@
 }
 
 body {
-    font-family: 'Segoe UI', system-ui, sans-serif;
-    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+    font-family: 'JetBrains Mono', monospace;
+    background: #000000;
     color: #ffffff;
     display: flex;
     justify-content: center;
@@ -16,21 +18,20 @@ body {
 }
 
 .container {
-    background: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(10px);
+    background: #0a0a0a;
     padding: 30px;
     border-radius: 16px;
     width: 100%;
-    max-width: 400px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    border: 1px solid #333333;
 }
 
 h1 {
     text-align: center;
     margin-bottom: 25px;
-    font-size: 24px;
-    color: #a29bfe;
+    font-size: 22px;
+    color: #ffffff;
     letter-spacing: 1px;
 }
 
@@ -43,29 +44,30 @@ h1 {
 #result {
     flex: 1;
     padding: 15px;
-    background: #14141f;
-    border: 2px solid #3c3c5a;
-    color: #00ffcc;
+    background: #000000;
+    border: 2px solid #444444;
+    color: #ffffff;
     border-radius: 8px;
     font-size: 18px;
-    font-family: 'Courier New', monospace;
+    font-family: 'JetBrains Mono', monospace;
     outline: none;
     font-weight: bold;
     letter-spacing: 1px;
 }
 
 #copy-btn {
-    background: #3c3c5a;
-    border: none;
+    background: #1a1a1a;
+    border: 1px solid #444444;
     padding: 0 20px;
     border-radius: 8px;
     cursor: pointer;
     font-size: 20px;
     transition: 0.2s;
+    color: #ffffff;
 }
 
 #copy-btn:hover {
-    background: #4e4e75;
+    background: #333333;
 }
 
 .settings {
@@ -79,19 +81,18 @@ h1 {
 .setting label {
     display: block;
     margin-bottom: 10px;
-    color: #b2bec3;
-    font-size: 15px;
+    color: #bbbbbb;
+    font-size: 14px;
 }
 
 .setting span {
-    color: #a29bfe;
+    color: #ffffff;
     font-weight: bold;
 }
 
-/* Стилизация ползунка */
 input[type="range"] {
     width: 100%;
-    accent-color: #a29bfe;
+    accent-color: #ffffff;
     cursor: pointer;
 }
 
@@ -102,8 +103,8 @@ input[type="range"] {
 }
 
 .checkbox-group label {
-    color: #dfe6e9;
-    font-size: 15px;
+    color: #dddddd;
+    font-size: 14px;
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -111,20 +112,22 @@ input[type="range"] {
 }
 
 input[type="checkbox"] {
-    accent-color: #a29bfe;
-    width: 18px;
-    height: 18px;
+    accent-color: #ffffff;
+    width: 16px;
+    height: 16px;
     cursor: pointer;
 }
+
 #generate-btn {
     width: 100%;
     padding: 15px;
-    background: #a29bfe;
-    color: #1e1e2f;
+    background: #ffffff;
+    color: #000000;
     border: none;
     border-radius: 8px;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: bold;
+    font-family: 'JetBrains Mono', monospace;
     cursor: pointer;
     transition: 0.2s;
     text-transform: uppercase;
@@ -132,7 +135,6 @@ input[type="checkbox"] {
 }
 
 #generate-btn:hover {
-    background: #8c7ae6;
+    background: #cccccc;
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(162, 155, 254, 0.4);
 }
